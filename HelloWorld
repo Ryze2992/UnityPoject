@@ -1,0 +1,14 @@
+using UnityEngine;
+
+public class HelloWorld : MonoBehaviour
+{
+    void Start() 
+    {
+        print("Start");  
+    }
+
+    void Update()
+    {
+        print("Update");
+    }
+}
